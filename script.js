@@ -70,6 +70,17 @@ const recuerdos = [
     { archivo: "fotos/f6.jpeg", texto: "" },
     { archivo: "fotos/v1.mp4", texto: "" },
     { archivo: "fotos/f9.jpeg", texto: "" },
+    { archivo: "fotos/f10.jpeg", texto: "" },
+    { archivo: "fotos/f11.jpeg", texto: "" },
+    { archivo: "fotos/f12.jpeg", texto: "" },
+    { archivo: "fotos/f13.jpeg", texto: "" },
+    { archivo: "fotos/f14.jpeg", texto: "" },
+    { archivo: "fotos/v2.mp4", texto: "" },
+    { archivo: "fotos/f15.jpeg", texto: "" },
+    { archivo: "fotos/f16.jpeg", texto: "" },
+    { archivo: "fotos/f17.jpeg", texto: "" },
+    { archivo: "fotos/f18.jpeg", texto: "" },
+    
 ];
 const colIzq = document.getElementById("colIzq");
 const colDer = document.getElementById("colDer");
