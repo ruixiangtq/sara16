@@ -80,7 +80,7 @@ const recuerdos = [
     { archivo: "fotos/f16.jpeg", texto: "" },
     { archivo: "fotos/f17.jpeg", texto: "" },
     { archivo: "fotos/f18.jpeg", texto: "" },
-    { archivo: "fotos/f18.jpeg", texto: "" },
+    { archivo: "fotos/f19.jpeg", texto: "" },
     
 ];
 const colIzq = document.getElementById("colIzq");
