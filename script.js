@@ -8,7 +8,7 @@ const surpriseButton = document.getElementById("surpriseButton");
 // Música
 const musica = document.getElementById("musica");
 const musicButton = document.getElementById("musicButton");
-musica.volume = 0.5;
+musica.volume = 0.3;
 
 // De portada a carta + recuerdos
 surpriseButton.addEventListener("click", function() {
