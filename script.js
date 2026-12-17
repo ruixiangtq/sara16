@@ -5,12 +5,23 @@ const pagina = document.getElementById("pagina");
 // Botón
 const surpriseButton = document.getElementById("surpriseButton");
 
+// Música
+const musica = document.getElementById("musica");
+const musicButton = document.getElementById("musicButton");
+musica.volume = 0.5;
+
 // De portada a carta + recuerdos
 surpriseButton.addEventListener("click", function() {
     portada.classList.add("oculta");
     pagina.classList.remove("oculta");
     pagina.classList.add("pantalla");
     window.scrollTo(0, 0);
+
+    // Empieza la música (tiene que ir dentro del clic para que el navegador la permita)
+    musica.play().catch(function(error) {
+        console.log("No se pudo reproducir la música:", error);
+    });
+    musicButton.classList.remove("oculta");
 
     // Arrancamos los vídeos (sin sonido, el navegador lo permite)
     document.querySelectorAll(".polaroid video").forEach(function(v) {
@@ -19,6 +30,17 @@ surpriseButton.addEventListener("click", function() {
             console.log("No se pudo reproducir:", v.src, error);
         });
     });
+});
+
+// Botón para pausar o reanudar la música
+musicButton.addEventListener("click", function() {
+    if (musica.paused) {
+        musica.play();
+        musicButton.textContent = "🔊";
+    } else {
+        musica.pause();
+        musicButton.textContent = "🔇";
+    }
 });
 
 
@@ -80,9 +102,9 @@ const recuerdos = [
     { archivo: "fotos/f16.jpeg", texto: "" },
     { archivo: "fotos/f17.jpeg", texto: "" },
     { archivo: "fotos/f18.jpeg", texto: "" },
-    { archivo: "fotos/f19.jpeg", texto: "" },
-    
+    { archivo: "fotos/f19.jpeg", texto: "" }
 ];
+
 const colIzq = document.getElementById("colIzq");
 const colDer = document.getElementById("colDer");
 
